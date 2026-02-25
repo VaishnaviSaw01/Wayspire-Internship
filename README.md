@@ -1,54 +1,80 @@
-🌙✨ Certificate Repository
+# 🎵 AI-Based Emotion-Aware Song Recommendation System
 
-A dark–themed, interactive space showcasing my verified certifications & upcoming project work.
+## 📌 Overview
 
-<p align="center"> <img src="https://img.shields.io/badge/Theme-Dark-0d1117?style=for-the-badge&logo=github&logoColor=white"/> <img src="https://img.shields.io/badge/Maintainer-Vaishnavi%20Saw-6f42c1?style=for-the-badge"/> <img src="https://img.shields.io/badge/Status-Active-1abc9c?style=for-the-badge"/> </p>
-🖤 About This Repository
+This project is an AI-powered chatbot-based song recommendation system that suggests music based on the emotional tone of user conversations.
 
-A clean and minimal dark-themed archive of my academic & technical certificates.
-This repo will also evolve into a project hub, starting with my:
+The system analyzes user input using pre-trained NLP APIs and maps detected emotions (e.g., happy, sad, angry, relaxed) to curated song categories.
 
-🚀 Food Order Forecasting System (coming soon)
+---
 
-📂 Contents
-🎓 Certificates
+## 🚀 Features
 
-All uploaded certificates are available inside the repository folder.
-Click & view directly — no download required.
+- 🎤 Chatbot-based user interaction  
+- 🧠 Emotion detection using pre-trained NLP APIs  
+- 🎶 Song recommendation based on detected mood  
+- 🔌 Integration with external music metadata APIs  
+- ⚡ Real-time response generation  
+- 🛠 Modular backend architecture  
 
-📊 Upcoming Projects
-<details> <summary><strong>🌟 Food Order Forecasting System (Click to Preview)</strong></summary> <br>
+---
 
-🔮 Tech: Prophet, TensorFlow, Python, Flask, SQLite
-📈 Predicts daily food demand using time-series + weather patterns
-🧠 AI-driven accuracy improvements
-🗂️ Full pipeline & deployment guide coming soon
-<br>
+## 🏗️ System Architecture
 
-</details>
-🧭 How to Navigate
+1. User inputs message through chatbot interface  
+2. Backend sends text to Emotion Detection API  
+3. API returns dominant emotion  
+4. System maps emotion to predefined music category  
+5. Recommended songs are returned to the user  
 
-Open the Certificates folder to view documents
+---
 
-Check Upcoming Projects for future updates
+## 🧰 Tech Stack
 
-Clone locally if needed:
+- **Language:** Python  
+- **Backend Framework:** Flask  
+- **NLP APIs:** Pre-trained Emotion Analysis APIs  
+- **Chatbot Framework:** Dialogflow / Custom Bot  
+- **Music Data Source:** Public Music APIs  
 
-git clone <your-repo-link>
+---
 
-⚡ Roadmap
+## 🧠 Supported Emotion Categories
 
- Upload remaining certificates
+- Happy  
+- Sad  
+- Angry  
+- Relaxed  
+- Excited  
 
- Add Food Forecasting Project
+---
 
- Add project demos & screenshots
+## 📊 How It Works
 
- Add GitHub Pages dark-themed portfolio (optional)
+User Input → NLP Emotion API → Emotion Classification → Song Mapping → Recommendation Output
 
-👩‍💻 Author
+The system leverages pre-trained APIs instead of training custom ML models, focusing on integration and real-time recommendation logic.
 
-Vaishnavi Saw
-Always learning. Always building.
+---
 
-<p align="center"> <img src="https://img.shields.io/badge/Made%20with-❤️-red?style=for-the-badge"/> </p>
+## 🔒 Limitations
+
+- Emotion detection accuracy depends on external API performance  
+- API rate limits may impact response time  
+- No personalized learning model implemented  
+
+---
+
+## 📈 Future Improvements
+
+- Spotify API integration  
+- User preference learning  
+- Hybrid recommendation system (emotion + genre)  
+- Custom fine-tuned emotion model  
+
+---
+
+## 👩‍💻 Author
+
+**Vaishnavi Saw**  
+Artificial Intelligence Intern – Wayspire  
